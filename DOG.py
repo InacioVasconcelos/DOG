@@ -24,7 +24,7 @@ def obter_imagem_cachorro():
         print(f"Erro inesperado na requisição: {erro}")
     return None
 def main():
-    print("🐶 PetPix - Gerador de Doguinhos 🐶")
+    print(" PetPix - Gerador de Doguinhos ")
     url_imagem = obter_imagem_cachorro()
     if url_imagem is None:
         print("Não foi possível obter uma imagem desta vez. Tente novamente.")
